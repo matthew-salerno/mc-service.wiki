@@ -23,4 +23,4 @@ The arguments for ```mc-manager``` are as follows:
 |```service-stop``` | Tells the daemon to shut down|```mc-manager stop-service```|  
 
 \* Not yet implemented  
-\*\* Read the [section on the ramdisk](about-the-ramdisk) first! Not knowing what this does can cause wear on your drive at no benefit.
+\*\* Read the [section on the ramdisk](Ramdisk) first! Not knowing what this does can cause wear on your drive at no benefit.
