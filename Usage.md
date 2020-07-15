@@ -23,7 +23,4 @@ The arguments for ```mc-manager``` are as follows:
 |```service-stop``` | Tells the daemon to shut down|```mc-manager stop-service```|  
 
 \* Not yet implemented  
-\*\* Read the section on ramdisks first! Not knowing what this does can cause wear on your drive at no benefit.
-### The ramdisk
-All the ramdisk feature does is create a folder named ramdisk in the server directory. server.properties is told to use the level *ramdisk* when it starts and is set back to the original level-name after the server shuts down. **This means you must mount your own ramdisk to the empty server/ramdisk folder before using this feature**. This can be done with makefs or preferrably fstab to create a tmpfs or ramfs filesystem and mount it to that location.  
-Should your server stop unexpectadly, the ramdisk may not have backed up to your world folder. If the service detects this, it will not start on the first attempt and will print a message to the service log, *you will only see that the server failed to start from the app side*. You may still have your files in the ramdisk folder if your system did not power off, you can sudo into it to recover the files. Whenever you are ready, run the start command again. The service will ignore the error on the second attempt.
+\*\* Read the [section on the ramdisk](about-the-ramdisk) first! Not knowing what this does can cause wear on your drive at no benefit.
