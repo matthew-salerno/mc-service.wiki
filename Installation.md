@@ -15,4 +15,4 @@ sudo snap logs mc-service
 etc...
 ```  
 
-To use control the service, use the mc-manager app described in the *usage* section.
+To control the service, use the mc-manager app described in the *usage* section.
